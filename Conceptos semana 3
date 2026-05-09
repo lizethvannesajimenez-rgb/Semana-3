@@ -1,5 +1,13 @@
-repositorios :es el espacio virtual donde se almacena y organiza todo el historial de un proyecto
+repositorios :es el espacio virtual donde
+se almacena y organiza todo el historial 
+de un proyecto
 
-commit : guardas los cambios de forma permanente en el historial, permitiéndote volver a esa versión exacta en el futuro si fuera necesario.
+commit : guardas los cambios de forma 
+permanente en el historial, permitiéndote
+volver a esa versión exacta en el futuro
+si fuera necesario.
 
-push :Es la acción de enviar los cambios confirmados (commits) desde tu repositorio local hacia un repositorio remoto en la nube
+push :Es la acción de enviar los cambios
+confirmados (commits) desde tu repositorio
+local hacia un repositorio remoto en la
+nube
